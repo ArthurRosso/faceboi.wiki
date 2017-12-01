@@ -1,5 +1,5 @@
 * [Documento de Visão](Documento-de-Visão) 
-* Glossário
+* [Glossário](Glossário)
 * Diagramas
 * Regras de Negócio e Mensagens do Sistema
 * Protótipos
