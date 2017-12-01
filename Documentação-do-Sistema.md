@@ -1,4 +1,3 @@
-# Documentação do Sistema
 * [Documento de Visão](Documento-de-Visão) 
 * Glossário
 * Diagramas
