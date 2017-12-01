@@ -1,7 +1,7 @@
 # Documentação do Sistema  
 * [Documento de Visão](Documento-de-Visão) 
 * [Glossário](Glossário)
-* Diagramas
+* [Diagramas](Diagramas)
 * Regras de Negócio e Mensagens do Sistema
 * Protótipos
 * Requisitos Não Funcionais
