@@ -42,3 +42,39 @@ Fornece uma declaração de alto nível resumindo a posição que o produto pret
  Ao contrário **CONCORRENTES NO MERCADO**  
  Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  
 ```
+
+## 5. Necessidades e Funcionalidades do Produto
+
+### 1. Descrição da necessidade do usuário 1
+
+* Benefício: Critico/Importante/Interessante
+* Funcionalidades:  
+  I. Descrição/Nome da Funcionalidade do sistema 1.1  
+    * Atores Envolvidos:    
+
+  II. Descrição/Nome da Funcionalidade do sistema 1.2  
+    * Atores Envolvidos:     
+
+### 2. Descrição da necessidade do usuário 2
+
+* Benefício: Critico/Importante/Interessante
+* Funcionalidades:    
+  I. Descrição/Nome da Funcionalidade do sistema 2.1    
+    * Atores Envolvidos:      
+  
+  II. Descrição/Nome da Funcionalidade do sistema 2.2  
+    * Atores Envolvidos:  
+
+
+## 6. Proposta de Solução Tecnológica Escolhida
+
+Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc.
+
+## 7. Restrições
+
+Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.
+Exemplos de Restrições:  
+**Funcionais/Negócio** - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
+**Tecnológicas** - O aplicativo poderá ser executado nos navegadores Internet Explorer versão 4.0 e Mozilla Firefox;  
+**Operacionais** - Relacionar as restrições operacionais do sistema; mapeamento de Perfil por Funcionalidade. (Ex.: “As bases de assunto e as tabelas de domínio devem estar devidamente criadas no ambiente XPTO para permitir a correta execução do sistema; a funcionalidade XPTO02 só é permitida para o perfil X.”)
+***
