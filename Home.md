@@ -5,7 +5,6 @@
 * [Regras de Negócio e Mensagens do Sistema](Regras-de-Negócio-e-Mensagens-do-Sistema)
 * [Protótipos](Protótipos)
 * [Requisitos Não Funcionais](Requisitos-Não-Funcionais)
-* [InMemorySecurityConfig](InMemorySecurityConfig)
 * [ListaAnimais](ListaAnimais)
 * [Animal](Animal)
 * [ImportSql](ImportSql)
