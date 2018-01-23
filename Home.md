@@ -5,7 +5,6 @@
 * [Regras de Negócio e Mensagens do Sistema](Regras-de-Negócio-e-Mensagens-do-Sistema)
 * [Protótipos](Protótipos)
 * [Requisitos Não Funcionais](Requisitos-Não-Funcionais)
-* [ListaAnimais](ListaAnimais)
 * [ImportSql](ImportSql)
 
 ### Especificação de Casos de Uso
