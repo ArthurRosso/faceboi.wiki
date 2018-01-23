@@ -6,7 +6,6 @@
 * [Protótipos](Protótipos)
 * [Requisitos Não Funcionais](Requisitos-Não-Funcionais)
 * [ListaAnimais](ListaAnimais)
-* [Animal](Animal)
 * [ImportSql](ImportSql)
 
 ### Especificação de Casos de Uso
